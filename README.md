@@ -1,1 +1,1 @@
-# Joshua-Burpee-CS-340_CSD
+# CS-340_CSD
