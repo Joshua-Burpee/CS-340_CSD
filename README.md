@@ -1,1 +1,15 @@
 # CS-340_CSD
+
+* **How do you write programs that are maintainable, readable, and adaptable? Especially consider your work on the CRUD Python module from Project One, which you used to connect the dashboard widgets to the database in Project Two. What were the advantages of working in this way? How else could you use this CRUD Python module in the future?**
+  
+  The implementation of the AnimalShelter class for CRUD functions enables the code to be efficient and adaptable, as less time will be needed to make changes within each class that utilizes its logic; it is simply instantiated within each calling class instead of rewriting the same code within each of those classes. Establishing separate CRUD functions also enables better readability of the AnimalShelter class, as each function is made more compact and easier to follow execution. Comments also allow for the program to be more readable and adaptable, as they have the potential to be the only descriptions made by the original author for the purpose/function of variables/functions/classes/etc. This enables code to be more easily dissected in the future when necessary.
+  
+* **How do you approach a problem as a computer scientist? Consider how you approached the database or dashboard requirements that Grazioso Salvare requested. How did your approach to this project differ from previous assignments in other courses? What techniques or strategies would you use in the future to create databases to meet other client requests?**
+
+  First, I carefully analyzed the user requirements. Next, I designed a "rough" wireframe to include all of the interactable dashboard widgets that were outlined within the user requirements. following this, I developed the code using Dash and Dash Leaflet to produce a graphical user interface for interacting with the data. Lastly, I developed the middleware code that enabled all of the components to function harmoniously, as well as adding guards, input validation, and comments.
+
+  A strategy I will most certainly employ in the future is the development of clean, scalable middleware that handles more complex queries, such as aggregation. This will allow the system to be more flexible and adaptable to user needs.
+  
+* **What do computer scientists do, and why does it matter? How would your work on this type of project help a company, like Grazioso Salvare, to do their work better?**
+
+  Computer scientists fill a large number of rolls, with one focus being on system/app design which improves upon previous designs, using more efficient/secure algorithms to handle logic. Another focus is in automation, which is a high priority when it comes to managing large data sets like those accessed by Grazioso Salvare (GS). Automation reduces the amount of manual work that is needed by GS, resulting in a more efficient operation that can free resources to be used for more critical work. For example, the dashboard included a table that enables sorting and filtering of the data loaded from the MongoDB backend. Sorting and filtering enables GS to quickly scrub the data for specific values. 
